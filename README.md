@@ -1,5 +1,8 @@
 # 🚀 AI Face Attendance Backend API
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-attendai.support-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](http://attendai.support/) · Frontend: [Attendance-frontend-](https://github.com/lohith895/Attendance-frontend-)
+
+
 An AI-powered backend service for the Automated Attendance Management System built with **FastAPI**, **InsightFace**, **YOLOv8**, and **Supabase**. This service handles face detection, feature extraction, liveness anti-spoofing checks, identity matching, student face embedding training, and WhatsApp notification alerts for absences.
 
 ---
@@ -213,3 +216,10 @@ The quality module (`app/ai/quality.py`) inspects cropped facial region pixels u
 ## 📄 License
 
 This project is created for the Automated AI Face Attendance System. All rights reserved.
+
+---
+
+## 👨‍💻 Author
+
+**Appala Lohith Venkata Guptha**, Software Engineer
+[Portfolio](https://alohith-portfolio.vercel.app/) · [GitHub](https://github.com/lohith895)
